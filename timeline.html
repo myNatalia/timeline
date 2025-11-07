@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movimientos de Protesta en el Mundo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #c31432 0%, #240b36 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .legend {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .legend-item {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 500;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 30px;
+            width: 3px;
+            height: 100%;
+            background: white;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 70px;
+            margin-bottom: 40px;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 20px;
+            top: 10px;
+            width: 20px;
+            height: 20px;
+            background: white;
+            border: 4px solid #c31432;
+            border-radius: 50%;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .timeline-content h3 {
+            color: #c31432;
+            font-size: 1.4em;
+            margin-bottom: 10px;
+        }
+
+        .timeline-content .date {
+            display: inline-block;
+            background: #c31432;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85em;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .timeline-content .category {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85em;
+            margin-bottom: 10px;
+            font-weight: bold;
+            margin-left: 8px;
+        }
+
+        .category.worker {
+            background: #ffe0e0;
+            color: #c31432;
+        }
+
+        .category.peasant {
+            background: #e0ffe0;
+            color: #2d7a3f;
+        }
+
+        .category.civil-rights {
+            background: #fff8e0;
+            color: #d4a500;
+        }
+
+        .timeline-content p {
+            color: #333;
+            line-height: 1.6;
+            font-size: 0.95em;
+        }
+
+        .conclusion {
+            margin-top: 50px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .conclusion h2 {
+            color: #c31432;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .conclusion p {
+            color: #333;
+            line-height: 1.7;
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .timeline-item {
+                padding-left: 60px;
+            }
+
+            .timeline::before {
+                left: 20px;
+            }
+
+            .timeline-dot {
+                left: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>✊ Movimientos Obreros y Campesinos</h1>
+            <p class="subtitle">1800-2025: Dos Siglos de Lucha por la Tierra y el Trabajo Digno</p>
+        </div>
+
+        <div class="legend">
+            <div class="legend-item">🛠️ Movimientos Obreros</div>
+            <div class="legend-item">🌾 Movimientos Campesinos</div>
+        </div>
+        
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>⚔️ Revoluciones Liberales Europeas</h3>
+                    <span class="date">1820-1848</span>
+                    <span class="category worker">🛠️ Obrero</span>
+                    <p>Ejércitos monárquicos reprimieron protestas con ejecuciones masivas, provocando levantamientos armados y barricadas urbanas donde los civiles formaron milicias populares contra la opresión.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>📜 Movimiento Cartista</h3>
+                    <span class="date">1838-1857</span>
+                    <span class="category worker">🛠️ Obrero</span>
+                    <p>Tras la Masacre de Peterloo donde soldados mataron a manifestantes, el movimiento obrero respondió con huelgas generales y peticiones masivas que reunieron millones de firmas exigiendo derechos políticos.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>🚩 Comuna de París</h3>
+                    <span class="date">1871</span>
+                    <span class="category worker">🛠️ Obrero</span>
+                    <p>El ejército francés ejecutó a 20,000 communards durante la "Semana Sangrienta", luego de que estos establecieran un gobierno popular obrero con educación laica y autogestión obrera revolucionaria.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>🇲🇽 Revolución Mexicana</h3>
+                    <span class="date">1910-1920</span>
+                    <span class="category peasant">🌾 Campesino</span>
+                    <p>La dictadura porfirista ejecutó opositores y reprimió campesinos, desatando una guerra civil donde ejércitos populares lucharon por tierra y libertad, logrando una constitución con derechos sociales.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>⭐ Revolución Rusa</h3>
+                    <span class="date">1917</span>
+                    <span class="category worker">🛠️ Obrero</span>
+                    <p>El hambre y la represión zarista durante la guerra llevaron a los bolcheviques a tomar el Palacio de Invierno, estableciendo el primer gobierno socialista mediante soviéticos obreros y consejos populares.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>✊🏿 Movimiento Derechos Civiles</h3>
+                    <span class="date">1955-1968</span>
+                    <span class="category civil-rights">⚖️ Derechos Civiles</span>
+                    <p>Policías atacaron manifestantes con perros y mangueras, mientras activistas respondían con boicots de buses y sentadas pacíficas que desafiaban la segregación racial en Estados Unidos.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>📚 Protestas Estudiantiles Globales</h3>
+                    <span class="date">1968</span>
+                    <span class="category worker">🛠️ Obrero</span>
+                    <p>Gobiernos reprimieron brutalmente: México masacró estudiantes en Tlatelolco, Francia enfrentó protestas con violencia policial, y tanques soviéticos invadieron Praga aplastando la primavera.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>🧱 Revoluciones Europa del Este</h3>
+                    <span class="date">1989</span>
+                    <span class="category worker">🛠️ Obrero</span>
+                    <p>Dictaduras comunistas usaron policía secreta y censura por décadas, hasta que protestas masivas de trabajadores y huelgas generales derribaron el Muro de Berlín y transformaron la región.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>🇿🇦 Fin del Apartheid</h3>
+                    <span class="date">1994</span>
+                    <span class="category civil-rights">⚖️ Derechos Civiles</span>
+                    <p>El régimen racista cometió masacres como Sharpeville, mientras el ANC organizaba resistencia armada y boicots internacionales forzaron elecciones multirraciales y el fin de la segregación.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>🌍 Primavera Árabe</h3>
+                    <span class="date">2010-2012</span>
+                    <span class="category worker">🛠️ Obrero</span>
+                    <p>Dictaduras de décadas dispararon contra manifestantes, desatando protestas masivas organizadas mediante redes sociales que derrocaron gobiernos en Túnez y Egipto.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>✊🏿 Black Lives Matter</h3>
+                    <span class="date">2020</span>
+                    <span class="category civil-rights">⚖️ Derechos Civiles</span>
+                    <p>El asesinato de George Floyd por policía generó protestas globales donde manifestantes derribaron estatuas coloniales y exigieron reformas policiales contra la violencia racial.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>🧕 Protestas en Irán</h3>
+                    <span class="date">2022-2023</span>
+                    <span class="category civil-rights">⚖️ Derechos Civiles</span>
+                    <p>La muerte de Mahsa Amini bajo custodia policial provocó que mujeres quemaran hijabs en las calles, gritando "Mujer, Vida, Libertad" frente a violenta represión estatal.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>💰 Crisis del Costo de Vida</h3>
+                    <span class="date">2023-2024</span>
+                    <span class="category worker">🛠️ Obrero</span>
+                    <p>Gobiernos reprimieron protestas por hambre con fuerza bruta, generando saqueos a supermercados y bloqueos de carreteras en múltiples países afectados por inflación.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>🗳️ Protestas Electorales</h3>
+                    <span class="date">2024</span>
+                    <span class="category civil-rights">⚖️ Derechos Civiles</span>
+                    <p>Ante fraudes electorales y arrestos de opositores, ciudadanos organizaron movilizaciones masivas con observación internacional en México y Georgia defendiendo la democracia.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>🌍 Crisis Climática y Alimentaria</h3>
+                    <span class="date">2025</span>
+                    <span class="category peasant">🌾 Campesino</span>
+                    <p>Fenómenos climáticos extremos y escasez de alimentos provocan protestas globales. Manifestantes exigen acción inmediata contra el cambio climático y bloquean infraestructura crítica enfrentando represión policial.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="conclusion">
+            <h2>📖 Conclusión: Dos Siglos de Lucha por la Justicia</h2>
+            <p>A lo largo de estos más de 200 años, los movimientos de protesta han demostrado ser una fuerza fundamental en la transformación de las sociedades. Desde las luchas por derechos básicos y libertades políticas en los siglos XVIII y XIX, hasta las batallas contemporáneas por justicia social, igualdad y supervivencia planetaria, estos movimientos comparten un patrón común: surgen como respuesta a sistemas opresivos, desigualdades estructurales y violaciones sistemáticas de derechos humanos.</p>
+            
+            <p><strong>Los movimientos campesinos y obreros</strong> han sido protagonistas centrales de esta historia. Desde las barricadas obreras de la Comuna de París hasta los ejércitos campesinos zapatistas en México, desde los soviéticos de trabajadores rusos hasta las huelgas generales que derribaron el Muro de Berlín, la clase trabajadora ha demostrado una capacidad extraordinaria para organizarse y confrontar estructuras de poder profundamente arraigadas.</p>
+            
+            <p>La evolución de estas protestas refleja los cambios tecnológicos y sociales de cada era, desde las barricadas del siglo XIX hasta los hashtags del siglo XXI. Sin embargo, permanece constante la capacidad de la ciudadanía para organizarse y desafiar al poder establecido, incluso frente a la represión violenta.</p>
+            
+            <p>En el presente, enfrentamos una convergencia sin precedentes de crisis climáticas, económicas y sociales que continúa generando nuevas formas de resistencia civil. La historia nos muestra que cuando los canales de diálogo se cierran, las calles se convierten en el último recurso para la demanda de justicia.</p>
+            
+            <p><strong>Las luchas continúan:</strong> trabajadores exigiendo salarios dignos, campesinos defendiendo sus tierras contra el despojo, comunidades enfrentando la devastación climática. Cada generación hereda y renueva el legado de resistencia, recordándonos que los derechos nunca son otorgados voluntariamente por el poder, sino conquistados mediante la organización colectiva y la acción directa.</p>
+        </div>
+    </div>
+</body>
+</html>
